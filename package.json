@@ -12,8 +12,7 @@
     "test": "turbo run test"
   },
   "devDependencies": {
-    "turbo": "^2.11.13",
-    "webpack-cli": "^7.3.1"
+    "turbo": "^2.11.13"
   },
   "engines": {
     "node": "22.22.2"
