@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.20.1](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.20.1)
+
+> December 1, 2026
+
+### Fixes 🎯
+
+- export webpack-cli and vitest packages
+
 ## [v0.20.0](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.20.0)
 
 > November 24, 2026
