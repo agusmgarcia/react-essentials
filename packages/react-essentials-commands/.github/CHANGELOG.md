@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.20.2](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.20.2)
+
+> December 2, 2026
+
+### Fixes 🎯
+
+- adjust jsdom dependency
+
 ## [v0.20.1](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.20.1)
 
 > December 1, 2026
