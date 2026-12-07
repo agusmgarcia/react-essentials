@@ -77,6 +77,21 @@ export function getName(error: unknown, notFound?: string): string | undefined {
 }
 
 /**
+ * Extracts the stack from an error object.
+ *
+ * @param error - The error object to extract the stack from.
+ * @param notFound - Optional string to return if the error does not have a stack.
+ *
+ *  @returns The stack from the error object, or the `notFound` string if provided, or a default stack if no stack is found.
+ */
+export function getStack(
+  error: unknown,
+  notFound?: string,
+): string | undefined {
+  return getPropertyHelper(error, "stack", notFound || "");
+}
+
+/**
  * Executes a synchronous function and catches any errors that occur.
  *
  * If the `callback` function throws an error the `catchCallback` function is called with the error.

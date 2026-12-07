@@ -124,6 +124,7 @@ errors.handle(
 
 errors.getMessage(new Error("My message")); // => "My message"
 errors.getName(new Error("My message")); // => "Error"
+errors.getStack(new Error("My message")); // => "'Error: MyMessage\n    at <anonymous>:1:2'"
 
 const result = input.startsWith("a")
   ? true
