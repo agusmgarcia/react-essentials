@@ -706,7 +706,7 @@ export function createAzureFunc(
       {
         allowImportsFrom: ["{element}", "{dirname}/*.types.ts"],
         name: "src/*/*/**/index.ts",
-        pattern: "src/*/*/**/index.ts",
+        pattern: [["src/*/*/**/index.ts", "!src/functions/*/index.ts"]],
       },
 
       // <============================ CLIENTS ============================> //
@@ -810,9 +810,14 @@ export function createAzureFunc(
 
       // <=========================== FUNCTIONS ===========================> //
       {
-        allowImportsFrom: [],
+        allowImportsFrom: ["src/utils/index.ts"],
         name: "src/functions/index.ts",
         pattern: "src/functions/index.ts",
+      },
+      {
+        allowImportsFrom: ["src/utils/index.ts"],
+        name: "src/functions/*/index.ts",
+        pattern: "src/functions/*/index.ts",
       },
       {
         allowImportsFrom: [
