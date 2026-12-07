@@ -30,6 +30,21 @@ export function emit(
   throw errorOrMessage;
 }
 
+function getPropertyHelper(
+  error: unknown,
+  propertyName: string,
+  notFound: string,
+): string | undefined {
+  if (typeof error === "undefined") return undefined;
+  if (typeof error === "string") return error;
+  if (properties.has(error, propertyName, "string")) return error[propertyName];
+  if (properties.has(error, propertyName, "number"))
+    return error[propertyName].toString();
+  if (properties.has(error, propertyName, "boolean"))
+    return error[propertyName].toString();
+  return notFound;
+}
+
 /**
  * Extracts the message from an error object.
  *
@@ -42,14 +57,23 @@ export function getMessage(
   error: unknown,
   notFound?: string,
 ): string | undefined {
-  if (typeof error === "undefined") return undefined;
-  if (typeof error === "string") return error;
-  if (properties.has(error, "message", "string")) return error.message;
-  if (properties.has(error, "message", "number"))
-    return error.message.toString();
-  if (properties.has(error, "message", "boolean"))
-    return error.message.toString();
-  return notFound || "An unexpected error occurred";
+  return getPropertyHelper(
+    error,
+    "message",
+    notFound || "An unexpected error occurred",
+  );
+}
+
+/**
+ * Extracts the name from an error object.
+ *
+ * @param error - The error object to extract the name from.
+ * @param notFound - Optional string to return if the error does not have a name.
+ *
+ *  @returns The name from the error object, or the `notFound` string if provided, or a default name if no name is found.
+ */
+export function getName(error: unknown, notFound?: string): string | undefined {
+  return getPropertyHelper(error, "name", notFound || "Error");
 }
 
 /**

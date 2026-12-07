@@ -123,6 +123,7 @@ errors.handle(
 );
 
 errors.getMessage(new Error("My message")); // => "My message"
+errors.getName(new Error("My message")); // => "Error"
 
 const result = input.startsWith("a")
   ? true
