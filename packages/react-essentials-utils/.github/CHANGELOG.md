@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.19.0](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-utils@v0.19.0)
+
+> December 23, 2026
+
+### Features ✅
+
+- **errors**: add getStack method
+- **errors**: add getName method
+
 ## [v0.18.0](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-utils@v0.18.0)
 
 > November 24, 2026
