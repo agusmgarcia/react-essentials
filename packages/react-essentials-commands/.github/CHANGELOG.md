@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.21.0](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.21.0)
+
+> December 23, 2026
+
+### Features ✅
+
+- **errors**: add getStack method
+- **errors**: add getName method
+
+### Fixes 🎯
+
+- **eslint**: allow azure functions index to import from utils
+
 ## [v0.20.2](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.20.2)
 
 > December 2, 2026
