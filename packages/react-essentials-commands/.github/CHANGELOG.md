@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.21.1](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.21.1)
+
+> December 23, 2026
+
+### Fixes 🎯
+
+- **eslint**: allow azure functions index to import from the element itself
+
 ## [v0.21.0](https://github.com/agusmgarcia/react-essentials/tree/@agusmgarcia/react-essentials-commands@v0.21.0)
 
 > December 23, 2026
