@@ -815,7 +815,11 @@ export function createAzureFunc(
         pattern: "src/functions/index.ts",
       },
       {
-        allowImportsFrom: ["src/utils/index.ts"],
+        allowImportsFrom: [
+          "{element}",
+          "{dirname}/*.types.ts",
+          "src/utils/index.ts",
+        ],
         name: "src/functions/*/index.ts",
         pattern: "src/functions/*/index.ts",
       },
